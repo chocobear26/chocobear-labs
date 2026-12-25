@@ -8,7 +8,8 @@ Querformate werden dort mittig quadratisch zugeschnitten, in der Grossansicht er
 `<app>--<titel>.<endung>`, zum Beispiel `waldlaeufer--boss-kampf.png`.
 Querformat: `waldlaeufer--level-auswahl--breit.png`.
 
-Apps: `mood-checker`, `juntos`, `waldlaeufer`, `farbdorf`, `lesespiel`, `aemtli`.
+Apps: `mood-checker`, `juntos`, `waldlaeufer`, `farbdorf`, `aemtli`,
+`family-notes`, `tiefgang`, `genesis`, `merhaba`, `pizza-party`.
 (`allgemein` ist erlaubt, wird aber aktuell nirgends angezeigt, weil jede Lane zu einer App gehört.)
 Erlaubt: jpg, png, webp, gif (max. 5 MB) und mp4, webm (max. 40 MB).
 Vorschaubild für ein Video: gleicher Name, aber `.jpg`/`.png`.
