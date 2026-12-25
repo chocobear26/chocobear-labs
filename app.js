@@ -73,9 +73,13 @@
   var APPS = {
     'mood-checker': 'Mood Checker',
     'juntos': 'JuntOS',
+    'family-notes': 'Family Notes',
     'waldlaeufer': 'Waldläufer',
     'farbdorf': 'Farbdorf',
-    'lesespiel': 'Lesespiel',
+    'tiefgang': 'Tiefgang',
+    'genesis': 'Genesis',
+    'merhaba': 'Merhaba',
+    'pizza-party': 'Pizza Party',
     'aemtli': 'Ämtli',
     'allgemein': 'Allgemein'
   };

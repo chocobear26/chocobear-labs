@@ -26,7 +26,8 @@ MEDIA = ROOT / "media"
 OUT = MEDIA / "media.json"
 TEXTE = MEDIA / "texte.json"
 
-APPS = {"mood-checker", "juntos", "waldlaeufer", "farbdorf", "lesespiel", "aemtli", "allgemein"}
+APPS = {"mood-checker", "juntos", "family-notes", "waldlaeufer", "farbdorf", "tiefgang", "genesis",
+        "merhaba", "pizza-party", "aemtli", "allgemein"}
 BILD = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
 VIDEO = {".mp4", ".webm"}
 MAX_BILD = 5 * 1024 * 1024
